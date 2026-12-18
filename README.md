@@ -1,2 +1,2 @@
-# rigmath
-RigMath - free PC calculators: PSU, bottleneck, sensitivity, PPI, FOV
+# RigMath
+Free PC calculators. Static site, no build step. Deploy: Cloudflare Pages, output `/`.
